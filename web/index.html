@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b1024">
+<title>Hogwarts Hotel</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <div id="frame">
+    <canvas id="stage" width="800" height="360"></canvas>
+
+    <div id="room-title"></div>
+
+    <div id="hud-top">
+      <div class="hud-player">
+        <canvas id="hud-face" width="22" height="22"></canvas>
+        <span id="hud-name">Aluno</span>
+        <span id="hud-house" class="house-badge">Grifinória</span>
+      </div>
+      <div class="hud-spacer"></div>
+      <button id="btn-online" class="hud-btn" title="Jogo online (salas, chat e avatares)">🌐 Off</button>
+      <button id="btn-cup" class="hud-btn gold" title="Taça das Casas">🏆 <span id="hud-cup-txt">Taça 0/300</span></button>
+      <div class="hud-coins" title="Galeões">🪙 <span id="hud-gold">0</span></div>
+      <button id="btn-mute" class="hud-btn" title="Ligar/desligar som">🔊</button>
+      <button id="btn-full" class="hud-btn" title="Tela cheia">⛶</button>
+    </div>
+
+    <div id="quest-chip" class="hidden" title="Abrir Diário de Missões"></div>
+
+    <div id="mode-banner" class="hidden"></div>
+
+    <form id="chat-bar" autocomplete="off">
+      <input id="chat-input" maxlength="90" placeholder="Diga algo aos colegas..." aria-label="Mensagem do chat">
+      <button type="submit" class="btn small">Dizer</button>
+    </form>
+    <button id="btn-emote" class="hud-btn" type="button" title="Emotes: acenar, dançar, rir, sentar" aria-label="Emotes">😀</button>
+    <div id="emote-menu" class="hidden"></div>
+
+    <div id="dock">
+      <button class="dock-btn" data-dock="map"><span class="ico">🗺️</span><span>Mapa</span></button>
+      <button class="dock-btn" data-dock="catalog"><span class="ico">🛋️</span><span>Catálogo</span></button>
+      <button class="dock-btn" data-dock="inventory"><span class="ico">🎒</span><span>Inventário</span></button>
+      <button class="dock-btn" id="btn-arrange"><span class="ico">🧹</span><span>Arrumar</span></button>
+      <button class="dock-btn" data-dock="wardrobe"><span class="ico">👕</span><span>Armário</span></button>
+      <button class="dock-btn" data-dock="diary"><span class="ico">📖</span><span>Diário</span></button>
+      <button class="dock-btn" data-dock="help"><span class="ico">❓</span><span>Ajuda</span></button>
+    </div>
+
+    <div id="modal-root"></div>
+    <div id="toast-root"></div>
+    <div id="create-screen" class="hidden"></div>
+    <div id="fade"></div>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

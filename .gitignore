@@ -1,0 +1,7 @@
+node_modules/
+dist/
+build/
+web/game.js
+web/game.js.map
+*.log
+*.keystore
